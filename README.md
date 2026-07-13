@@ -9,7 +9,7 @@
 - Python Development
 - Data Visualization
 
-💡 Skilled in Python, SQL, Power BI, Pandas, NumPy, and Scikit-learn.
+💡 Skilled in Python, SQL, Power BI, Pandas, NumPy, Scikit-learn and Figma.
 
 ---
 
@@ -23,7 +23,8 @@
 - Excel
 - Power BI
 - Jupyter Notebook
-
+- Figma
+  
 ### Libraries
 - Pandas
 - NumPy
